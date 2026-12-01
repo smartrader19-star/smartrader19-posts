@@ -8603,6 +8603,32 @@
    "comment": "Did you sell in November? \ud83d\udc47",
    "batch": "stpost 2026-12-05 (queued by hourly.py)",
    "added": "2026-12-01T15:48:44.000Z"
+  },
+  {
+   "id": "20261206T2000_8e55f3d5",
+   "at": "2026-12-06T20:00",
+   "platforms": [
+    "ig"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-06/2000_tw-btc-did-nothing.mp4",
+   "caption": "The numbers: Bitcoin traded around $59,747 on Nov 24 2026 and $59,536 on Nov 30, while the S&P 500 posted its best day since April 2025. It is still roughly 50% below its ~$126,000 record from October 2025.\n\n\"Digital gold\" was supposed to move on its own. Lately it has mostly gone nowhere.\n\nStill holding Bitcoin? \ud83d\udc47\n\n(Prices: Yahoo.) Not financial advice.\n\n#Bitcoin #BTC #crypto #stockmarket #investing #NVDA",
+   "comment": "Still holding? \ud83d\udc47",
+   "batch": "stpost 2026-12-06 (queued by hourly.py)",
+   "added": "2026-12-01T15:49:37.000Z"
+  },
+  {
+   "id": "20261206T2000_97ece060",
+   "at": "2026-12-06T20:00",
+   "platforms": [
+    "fb"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-06/2000_tw-btc-did-nothing_fb.mp4",
+   "caption": "The numbers: Bitcoin traded around $59,747 on Nov 24 2026 and $59,536 on Nov 30, while the S&P 500 posted its best day since April 2025. It is still roughly 50% below its ~$126,000 record from October 2025.\n\n\"Digital gold\" was supposed to move on its own. Lately it has mostly gone nowhere.\n\nStill holding Bitcoin? \ud83d\udc47\n\n(Prices: Yahoo.) Not financial advice.\n\n#Bitcoin #BTC #crypto #stockmarket #investing #NVDA",
+   "comment": "Still holding? \ud83d\udc47",
+   "batch": "stpost 2026-12-06 (queued by hourly.py)",
+   "added": "2026-12-01T15:49:37.000Z"
   }
  ]
 }
