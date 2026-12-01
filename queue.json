@@ -8551,6 +8551,32 @@
    "comment": "Yes or no on the merger? \ud83d\udc47",
    "batch": "stpost 2026-12-03 (queued by hourly.py)",
    "added": "2026-12-01T15:46:39.000Z"
+  },
+  {
+   "id": "20261204T2000_92ed39c9",
+   "at": "2026-12-04T20:00",
+   "platforms": [
+    "ig"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-04/2000_tw-anthropic-below-ipo-then-up.mp4",
+   "caption": "The numbers: Anthropic priced its IPO at $83 on Nov 18 2026, opened at $111.50, then slid to a $81.91 close on Nov 24, below the IPO price. By Nov 30 it closed at $106.45, +30% from that low.\n\nThe lesson isn't \"always hold\". It's that selling in a panic locks in the worst price of the week.\n\nDid you sell, hold or buy more? \ud83d\udc47\n\n(Sources: Forbes, CNN, Nov 2026. Prices: Yahoo.) Not financial advice.\n\n#Anthropic #IPO #tradingpsychology #stockmarket #investing #stocks",
+   "comment": "Sold, held or bought more? \ud83d\udc47",
+   "batch": "stpost 2026-12-04 (queued by hourly.py)",
+   "added": "2026-12-01T15:47:42.000Z"
+  },
+  {
+   "id": "20261204T2000_866ebd4c",
+   "at": "2026-12-04T20:00",
+   "platforms": [
+    "fb"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-04/2000_tw-anthropic-below-ipo-then-up_fb.mp4",
+   "caption": "The numbers: Anthropic priced its IPO at $83 on Nov 18 2026, opened at $111.50, then slid to a $81.91 close on Nov 24, below the IPO price. By Nov 30 it closed at $106.45, +30% from that low.\n\nThe lesson isn't \"always hold\". It's that selling in a panic locks in the worst price of the week.\n\nDid you sell, hold or buy more? \ud83d\udc47\n\n(Sources: Forbes, CNN, Nov 2026. Prices: Yahoo.) Not financial advice.\n\n#Anthropic #IPO #tradingpsychology #stockmarket #investing #stocks",
+   "comment": "Sold, held or bought more? \ud83d\udc47",
+   "batch": "stpost 2026-12-04 (queued by hourly.py)",
+   "added": "2026-12-01T15:47:42.000Z"
   }
  ]
 }
