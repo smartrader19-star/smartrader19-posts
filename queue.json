@@ -8525,6 +8525,32 @@
    "comment": "How much did you spend? \ud83d\udc47",
    "batch": "stpost 2026-12-02 (queued by hourly.py)",
    "added": "2026-12-01T15:45:42.000Z"
+  },
+  {
+   "id": "20261203T2000_415a28a1",
+   "at": "2026-12-03T20:00",
+   "platforms": [
+    "ig"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-03/2000_tw-tsla-merger-not-on-ballot.mp4",
+   "caption": "The facts: Tesla's annual shareholder meeting is Dec 3 2026. Reports say Tesla and SpaceX are negotiating an all-stock merger, but nothing has been announced and the merger is not on the meeting's agenda. Musk has said a merger vote would need yes votes from 50% of ALL Tesla shares (about 1.98 billion), not just the shares that vote, and that it \"may or may not succeed\".\n\nThe stock: $345.82 on Nov 20, $413.73 on Nov 30.\n\nTesla shareholders: yes or no on a SpaceX merger? \ud83d\udc47\n\n(Sources: WSJ Nov 29; 24/7 Wall St.; Tesla proxy reporting, Dec 2026. Prices: Yahoo.) Not financial advice.\n\n#TSLA #Tesla #SpaceX #ElonMusk #stockmarket #investing",
+   "comment": "Yes or no on the merger? \ud83d\udc47",
+   "batch": "stpost 2026-12-03 (queued by hourly.py)",
+   "added": "2026-12-01T15:46:39.000Z"
+  },
+  {
+   "id": "20261203T2000_e7b27c24",
+   "at": "2026-12-03T20:00",
+   "platforms": [
+    "fb"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-03/2000_tw-tsla-merger-not-on-ballot_fb.mp4",
+   "caption": "The facts: Tesla's annual shareholder meeting is Dec 3 2026. Reports say Tesla and SpaceX are negotiating an all-stock merger, but nothing has been announced and the merger is not on the meeting's agenda. Musk has said a merger vote would need yes votes from 50% of ALL Tesla shares (about 1.98 billion), not just the shares that vote, and that it \"may or may not succeed\".\n\nThe stock: $345.82 on Nov 20, $413.73 on Nov 30.\n\nTesla shareholders: yes or no on a SpaceX merger? \ud83d\udc47\n\n(Sources: WSJ Nov 29; 24/7 Wall St.; Tesla proxy reporting, Dec 2026. Prices: Yahoo.) Not financial advice.\n\n#TSLA #Tesla #SpaceX #ElonMusk #stockmarket #investing",
+   "comment": "Yes or no on the merger? \ud83d\udc47",
+   "batch": "stpost 2026-12-03 (queued by hourly.py)",
+   "added": "2026-12-01T15:46:39.000Z"
   }
  ]
 }
