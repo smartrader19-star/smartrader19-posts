@@ -8499,6 +8499,32 @@
    "comment": "Should he have come back? \ud83d\udc47",
    "batch": "stpost 2026-12-01 (queued by hourly.py)",
    "added": "2026-12-01T15:44:53.000Z"
+  },
+  {
+   "id": "20261202T2000_2dbf0af6",
+   "at": "2026-12-02T20:00",
+   "platforms": [
+    "ig"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-02/2000_tw-black-friday-13b.mp4",
+   "caption": "The numbers: Adobe Analytics says U.S. shoppers spent $13.1 billion online on Black Friday 2026, a record and up 11.1% from 2025, and forecast about $15.1 billion for Cyber Monday, the first $15 billion day.\n\nThe math: $50 a month invested at a 7% average return for 30 years grows to about $61,000. (Assumption only; returns are never guaranteed.)\n\nBe honest: how much did you spend this weekend? \ud83d\udc47\n\n(Sources: Adobe Analytics via The Washington Post and Quartz, Nov 2026.) Not financial advice.\n\n#BlackFriday #CyberMonday #investing #personalfinance #stockmarket #money",
+   "comment": "How much did you spend? \ud83d\udc47",
+   "batch": "stpost 2026-12-02 (queued by hourly.py)",
+   "added": "2026-12-01T15:45:42.000Z"
+  },
+  {
+   "id": "20261202T2000_2cb74c79",
+   "at": "2026-12-02T20:00",
+   "platforms": [
+    "fb"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-02/2000_tw-black-friday-13b_fb.mp4",
+   "caption": "The numbers: Adobe Analytics says U.S. shoppers spent $13.1 billion online on Black Friday 2026, a record and up 11.1% from 2025, and forecast about $15.1 billion for Cyber Monday, the first $15 billion day.\n\nThe math: $50 a month invested at a 7% average return for 30 years grows to about $61,000. (Assumption only; returns are never guaranteed.)\n\nBe honest: how much did you spend this weekend? \ud83d\udc47\n\n(Sources: Adobe Analytics via The Washington Post and Quartz, Nov 2026.) Not financial advice.\n\n#BlackFriday #CyberMonday #investing #personalfinance #stockmarket #money",
+   "comment": "How much did you spend? \ud83d\udc47",
+   "batch": "stpost 2026-12-02 (queued by hourly.py)",
+   "added": "2026-12-01T15:45:42.000Z"
   }
  ]
 }
