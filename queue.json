@@ -8709,6 +8709,19 @@
    "added": "2026-12-08T12:31:15.000Z"
   },
   {
+   "id": "20261211T0440_84fac0f1",
+   "at": "2026-12-11T04:40",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-literally-pltr.mp4",
+   "caption": "The numbers are real: Palantir closed January 2022 at $13.71 and closed at $180.87 on Dec 10 2026, about 13x. $10,000 would be worth about $131,900. \ud83d\udcc8\n\nWhat the card leaves out:\n\u2192 By December 2022 it had fallen to $6.42. Your $10,000 would have been about $4,700\n\u2192 You'd have had to hold through a 53% drop and two years of people laughing at it\n\u2192 For every Palantir there are stocks that fell 53% and never came back\n\u2192 Hindsight picks winners. Real life doesn't\n\nWould you have held at $6.42? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#PLTR #Palantir #stocks #investing #stockmarket #AIstocks",
+   "comment": "Would you have held? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
    "id": "20261211T1100_6179b34f",
    "at": "2026-12-11T11:00",
    "platforms": [
@@ -8719,7 +8732,7 @@
    "caption": "The math: 6% of $60,000 is $3,600 a year. A 50% match on the first 6% of pay (one of the most common 401(k) formulas) adds $1,800. At a 7% average yearly return for 30 years, that grows to about $510,088, and about $170,029 of it comes from the match alone. \ud83d\udcbc\n\nWhat the card leaves out (on purpose):\n\u2192 Not every job offers a match, and some matches take years to vest\n\u2192 7% is an average, not a promise; markets fall hard some years\n\u2192 Raises, job changes and early withdrawals (with penalties) change the result\n\u2192 Fees inside the plan eat into it\n\nBut if your job offers a match and you don't take it, you're turning down part of your pay.\n\nDo you get a 401(k) match? \ud83d\udc47\n\n-Cole\n\n(Assumption: flat $60,000 salary, yearly deposits, 7% average return. Illustration only.) Educational only, not financial advice.\n\n#401k #retirement #investing #personalfinance #compoundinterest #money",
    "comment": "Are you getting the full match? Follow Compound Cents for more.",
    "batch": "Compound Cents (queued by ccpost.py)",
-   "added": "2026-12-08T12:31:15.000Z"
+   "added": "2026-12-11T09:21:15.000Z"
   },
   {
    "id": "20261212T1100_d3a4f103",
@@ -8732,7 +8745,7 @@
    "caption": "Social Security tax (6.2%) only applies to wages up to a cap: $184,500 in 2026. \ud83e\uddfe\n\nThe math:\n\u2192 $184,500 \u00f7 $10,000,000 = 1.8% of the year's pay, about 7 days of work\n\u2192 After that, every dollar is taxed at 0% for Social Security\n\u2192 Most workers earn under the cap, so they pay on every dollar, all year\n\nMeanwhile, the 2025 Trustees Report projects the retirement trust fund runs short in 2033, when incoming taxes would cover about 77% of scheduled benefits.\n\nThe case for removing the cap: everyone pays the same rate on every dollar.\nThe case against: it's a huge tax hike, and it still wouldn't fix the gap on its own.\n\nShould the Social Security cap be removed? YES or NO \ud83d\udc47\n\n-Cole\n\n(Sources: SSA 2026 contribution and benefit base; 2025 Social Security Trustees Report.) Educational only, not financial advice.\n\n#socialsecurity #taxes #retirement #personalfinance #money #economy",
    "comment": "Scrap the cap or keep it? Follow Compound Cents for more.",
    "batch": "Compound Cents (queued by ccpost.py)",
-   "added": "2026-12-08T12:31:15.000Z"
+   "added": "2026-12-11T09:21:15.000Z"
   },
   {
    "id": "20261213T1100_cd9d771a",
@@ -8745,7 +8758,7 @@
    "caption": "The median first-time home buyer is 40, matching last year's all-time high, in the National Association of Realtors' 2026 Profile of Home Buyers and Sellers. \ud83c\udfe0\n\nThe numbers:\n\u2192 First-time buyer median age: 40 (it was 29 in 1981, when the survey began)\n\u2192 First-time buyers were 22% of purchases, barely up from last year's record low of 21%\n\u2192 Buyers who paid all cash were far older than buyers who financed\n\nOne side says: save harder, buy smaller, move somewhere cheaper.\nThe other side says: prices and rates have outrun incomes, and owners who locked in cheap mortgages aren't selling.\n\nIs owning a home still realistic for young Americans? YES or NO \ud83d\udc47\n\n-Cole\n\n(Source: National Association of Realtors, 2026 Profile of Home Buyers and Sellers, covering July 2025 - June 2026.) Educational only, not financial advice.\n\n#realestate #housingmarket #firsttimehomebuyer #mortgage #personalfinance #money",
    "comment": "How old were you when you bought? Follow Compound Cents for more.",
    "batch": "Compound Cents (queued by ccpost.py)",
-   "added": "2026-12-08T12:31:15.000Z"
+   "added": "2026-12-11T09:21:15.000Z"
   },
   {
    "id": "20261214T1100_37d033d6",
@@ -8758,7 +8771,228 @@
    "caption": "The numbers are real: Nvidia closed at $125.53 on Nov 20 2026, after Jensen Huang's Nov 12 resignation and the selloff that followed. On Nov 23 the board reinstated him and the stock closed at $165.05, up about 31% in one day. \ud83d\udcc8\n\nWhat the card leaves out (on purpose):\n\u2192 Nobody knew he'd be back. On Nov 20 the board was saying it wouldn't reinstate him\n\u2192 The stock was falling every day; buying felt like catching a knife\n\u2192 It has slipped since (about $131 on Dec 7), so holding gave much of it back\n\u2192 $125,000 in one stock during a scandal is a gamble, not a strategy\n\nHindsight trades are the easiest trades in the world.\n\nWould you have bought on Nov 20? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes. Sources: Nvidia 8-K Nov 23 2026; CNBC; CNN.) Educational only, not financial advice.\n\n#NVDA #Nvidia #stocks #investing #stockmarket #trading",
    "comment": "Would you have bought? Follow Compound Cents for more.",
    "batch": "Compound Cents (queued by ccpost.py)",
-   "added": "2026-12-08T12:31:15.000Z"
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261215T1100_6feb88a4",
+   "at": "2026-12-15T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-btc-vs-index.mp4",
+   "caption": "The numbers: Bitcoin closed January 2022 at about $38,483 and was about $46,500 on Dec 10 2026 (+21%). The S&P 500 (SPY), dividends reinvested, returned about +67% over the same stretch. \ud83e\ude99\n\nWhat the card leaves out:\n\u2192 Bitcoin hit about $115,800 (monthly close) in July 2025. Buy that month and you're down 60%\n\u2192 Pick a different start date and Bitcoin can win by a mile\n\u2192 Crypto isn't an index fund. It's a different kind of bet\n\nBitcoin or index fund for the next 5 years? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#Bitcoin #crypto #indexfunds #SP500 #investing #money",
+   "comment": "Bitcoin or index fund? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261216T1100_84cd39dc",
+   "at": "2026-12-16T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-walmart-beat-tech.mp4",
+   "caption": "The numbers: total returns with dividends reinvested, January 2022 monthly close to Dec 10 2026 (Yahoo adjusted closes). Walmart +184%, Amazon +67%, Microsoft +48%. \ud83d\uded2\n\nWhat the card leaves out:\n\u2192 One window. A different start date changes the ranking\n\u2192 Microsoft and Amazon are still enormous, profitable businesses\n\u2192 Boring can win, but it isn't guaranteed to\n\nDid you see Walmart coming? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#WMT #Walmart #MSFT #AMZN #stocks #investing",
+   "comment": "Did you see this coming? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261217T1100_50ad70f2",
+   "at": "2026-12-17T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-literally-o-monthly.mp4",
+   "caption": "The math: Realty Income pays its dividend monthly, latest $0.274 a share. 1,000 shares = $274 a month, $3,288 a year. \ud83c\udfe2\n\nWhat the card leaves out:\n\u2192 1,000 shares at $58.59 cost about $58,600. That's about a 5.6% yield, not free money\n\u2192 The stock's total return since January 2022 is only about +9% with dividends\n\u2192 Dividends are taxed and can be cut\n\nWould you take the monthly check? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#RealtyIncome #dividends #passiveincome #monthlydividends #investing #money",
+   "comment": "Monthly checks or growth? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261218T1100_5f17fbd0",
+   "at": "2026-12-18T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-avgo-nobody-knows.mp4",
+   "caption": "The numbers: total returns with dividends reinvested, January 2022 to Dec 10 2026. Broadcom (AVGO) about +498%, Tesla (TSLA) about +11%. Broadcom makes chips and networking parts for data centers, plus software. \ud83d\udd0c\n\nWhat the card leaves out:\n\u2192 Broadcom is about 35% below its 52-week high right now\n\u2192 A huge 5-year run can mean a lot of the good news is already in the price\n\u2192 Name recognition isn't a strategy either way\n\nCould you name what Broadcom makes? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#AVGO #Broadcom #TSLA #stocks #investing #stockmarket",
+   "comment": "Be honest \ud83d\udc47 Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261219T1100_cbf2f5b3",
+   "at": "2026-12-19T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-timing-gap.mp4",
+   "caption": "The research: Morningstar's latest Mind the Gap study (10 years through 2025) found investors' dollar-weighted returns trailed their funds' total returns by about 1.2 percentage points a year, roughly 12% of the return, mainly from the timing of buys and sells. \u23f1\ufe0f\n\nWhat the card leaves out:\n\u2192 It's an average. Some investors did better, many did worse\n\u2192 Over 30 years, 1.2% a year compounds into a very large gap\n\u2192 The fix is boring: automate, and stop reacting to headlines\n\nDid you sell anything in a panic this year? \ud83d\udc47\n\n-Cole\n\n(Source: Morningstar, Mind the Gap.) Educational only, not financial advice.\n\n#investing #tradingpsychology #indexfunds #personalfinance #money #stockmarket",
+   "comment": "Be honest \ud83d\udc47 Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261220T1100_e302b329",
+   "at": "2026-12-20T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-literally-christmas-1000.mp4",
+   "caption": "The math: $1,000 growing at a 7% average yearly return for 30 years becomes about $7,612. \ud83c\udf81\n\nWhat the card leaves out:\n\u2192 7% is an average, not a promise\n\u2192 Inflation means $7,600 in 30 years buys less than it does today\n\u2192 Christmas is also about people. Nobody needs to skip it, just maybe the extra stuff\n\nWould your family let you do this? \ud83d\udc47\n\n-Cole\n\n(Assumption: 7% average yearly return.) Educational only, not financial advice.\n\n#Christmas #investing #compoundinterest #personalfinance #money #indexfunds",
+   "comment": "Gifts or investing? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261221T1100_d374d06e",
+   "at": "2026-12-21T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-card-vs-savings.mp4",
+   "caption": "The numbers: the Federal Reserve's average credit card interest rate (all accounts, Aug 2026) was 21.19%. The FDIC national average savings rate (Nov 2026) was 0.39%. \ud83d\udcb3\n\nWhat the card leaves out:\n\u2192 High-yield savings accounts pay far more than the national average\n\u2192 Card interest only applies if you carry a balance; paying in full costs 0%\n\u2192 Paying off 21% debt is like earning 21%, guaranteed\n\nDo you carry a card balance? \ud83d\udc47\n\n-Cole\n\n(Sources: Federal Reserve G.19 via FRED; FDIC national rates.) Educational only, not financial advice.\n\n#creditcards #debt #savings #banks #personalfinance #money",
+   "comment": "Carry a balance or pay in full? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261222T1100_54d7bd18",
+   "at": "2026-12-22T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-nvda-pause.mp4",
+   "caption": "The numbers: Nvidia closed at $125.57 on Dec 10 2026 vs a 52-week high of $243.37 (-48%). Its total return since January 2022 is about +416%. \ud83d\udcc9\ud83d\udcc8\n\nWhat the card leaves out:\n\u2192 Someone who bought at the top is down almost half\n\u2192 Someone who bought in 2022 is up about 5x\n\u2192 Your result depends on when you bought, not just what\n\nBuy, hold or sell Nvidia here? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#NVDA #Nvidia #stocks #investing #stockmarket #AIstocks",
+   "comment": "Buy, hold or sell? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261223T1100_3b79c898",
+   "at": "2026-12-23T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-literally-cost-special.mp4",
+   "caption": "The facts: Costco declared a $30 special dividend on Nov 10 2026, paid Dec 4 to shareholders of record Nov 24, on top of its $1.47 quarterly dividend. 100 shares = $3,000. \ud83d\uded2\n\nWhat the card leaves out:\n\u2192 100 shares of Costco cost over $100,000\n\u2192 Special dividends are one-offs. The last one was $15, in early 2024\n\u2192 It's taxed, and the stock price dropped by about the payout\n\nCostco member or Costco shareholder? \ud83d\udc47\n\n-Cole\n\n(Source: Costco press release, Nov 10 2026.) Educational only, not financial advice.\n\n#COST #Costco #dividends #specialdividend #investing #money",
+   "comment": "Member or shareholder? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261224T1100_4e4ba18e",
+   "at": "2026-12-24T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-black-friday-13b.mp4",
+   "caption": "The numbers: Adobe Analytics said U.S. online spending hit a record $13.1 billion on Black Friday 2026, up 11.1% from 2025. $50 a month invested at 7% for 30 years grows to about $61,000. \ud83d\udecd\ufe0f\n\nWhat the card leaves out:\n\u2192 Some of that spending was planned gifts and needed stuff\n\u2192 For plenty of people, $50 a month really is tight\n\u2192 7% is an average, not a promise\n\nHow much did you spend this season? \ud83d\udc47\n\n-Cole\n\n(Source: Adobe Analytics, Nov 2026. Assumption: 7% average return.) Educational only, not financial advice.\n\n#BlackFriday #investing #personalfinance #money #spending #Christmas",
+   "comment": "Be honest \ud83d\udc47 Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261225T1100_b1e22e0a",
+   "at": "2026-12-25T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-start-at-25.mp4",
+   "caption": "The math: $100 a month at a 7% average yearly return, compounded monthly. From 25 to 65 (40 years) it grows to about $262,481. From 35 to 65 (30 years), about $121,997. The extra $12,000 you put in from 25 to 35 turns into about $140,484. \ud83c\udf84\n\nWhat the card leaves out:\n\u2192 7% is an average, not a promise\n\u2192 Inflation shrinks what those dollars buy\n\u2192 Starting late still beats never starting\n\nHow old were you when you started investing? \ud83d\udc47\n\n-Cole\n\n(Assumption: 7% average yearly return.) Educational only, not financial advice.\n\n#compoundinterest #investing #retirement #personalfinance #money #indexfunds",
+   "comment": "When did you start? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261226T1100_c6df5b35",
+   "at": "2026-12-26T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-literally-amd.mp4",
+   "caption": "The numbers are real: AMD closed January 2022 at $114.25 and closed at $407.45 on Dec 10 2026, about 3.6x. \ud83d\udcc8\n\nWhat the card leaves out:\n\u2192 By October 2022 it was $60.06, so your $10,000 was about $5,300\n\u2192 It's also about 38% below its 52-week high today\n\u2192 Picking the one chip stock that won is easy looking back\n\nWould you have held at $60? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#AMD #stocks #investing #stockmarket #AIstocks #trading",
+   "comment": "Would you have held? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261227T1100_0f0f92d5",
+   "at": "2026-12-27T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-tsla-11-percent.mp4",
+   "caption": "The numbers: Tesla's total return from the January 2022 monthly close to Dec 10 2026 is about +11%; SPY (S&P 500) with dividends reinvested is about +67%. \ud83d\ude97\n\nWhat the card leaves out:\n\u2192 Tesla is up many times over since 2019, so start date is everything\n\u2192 It's also in merger talks with SpaceX, which could change the story\n\u2192 A short window can make any stock look good or bad\n\nTesla or the index for 2027? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#TSLA #Tesla #SP500 #stocks #investing #stockmarket",
+   "comment": "Tesla or the index? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261228T1100_992b511b",
+   "at": "2026-12-28T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-gold-safe-haven.mp4",
+   "caption": "The numbers: GLD, the biggest gold fund, closed February 2026 at $483.75 and was $338.14 on Dec 10 2026, about -30%. The S&P 500 is about 10% below its high. \ud83e\ude99\n\nWhat the card leaves out:\n\u2192 Gold is still up about 100% since January 2022\n\u2192 Gold often moves on rates, the dollar and fear, not company earnings\n\u2192 \"Safe\" usually means it behaves differently, not that it can't fall\n\nDo you own gold? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#gold #GLD #investing #stockmarket #safehaven #money",
+   "comment": "Gold or stocks? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261229T1100_367f20a5",
+   "at": "2026-12-29T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-literally-ko-dividend.mp4",
+   "caption": "The math: Coca-Cola pays $0.53 a share every quarter, $2.12 a year. 1,000 shares = $2,120 a year. Total return since January 2022 with dividends reinvested: about +80%. \ud83e\udd64\n\nWhat the card leaves out:\n\u2192 1,000 shares at $95 cost about $95,000. That's about a 2.2% yield\n\u2192 The stock can fall, and dividends can be cut\n\u2192 Most of that return came from the dividend and steady growth, not hype\n\nDo you own any Coca-Cola? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#KO #CocaCola #dividends #passiveincome #investing #stocks",
+   "comment": "Do you own KO? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261230T1100_0aebb572",
+   "at": "2026-12-30T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-meta-metaverse.mp4",
+   "caption": "The numbers: Meta's total return from the January 2022 monthly close to Dec 10 2026 is about +109% (Yahoo adjusted closes). In 2022 the stock fell hard as metaverse spending ballooned, then rebounded as the company cut costs. \ud83e\udd7d\n\nWhat the card leaves out:\n\u2192 Meta is about 17% below its 52-week high\n\u2192 The metaverse unit still loses billions\n\u2192 A comeback doesn't mean every big bet works\n\nWould you buy Meta today? \ud83d\udc47\n\n-Cole\n\n(Prices: Yahoo closes through Dec 10 2026; 5-year figures from the Jan 2022 monthly close, dividends reinvested.) Educational only, not financial advice.\n\n#META #Meta #stocks #investing #stockmarket #tech",
+   "comment": "Buy Meta or pass? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261231T1100_34e155db",
+   "at": "2026-12-31T11:00",
+   "platforms": [
+    "fb2"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/cc/cole-2027-three-moves.mp4",
+   "caption": "Why these three: a 401(k) match is part of your pay; skipping it is turning down money. Card debt averages about 21% interest (Federal Reserve, 2026), so paying it off is a guaranteed return no investment matches. And automatic investing beats timing for most people (Morningstar's Mind the Gap). \ud83c\udf86\n\nWhat the card leaves out:\n\u2192 Not everyone has a 401(k) match\n\u2192 An emergency fund comes before investing for most people\n\u2192 Index funds still fall in bad years\n\nWhat's your #1 money goal for 2027? \ud83d\udc47\n\n-Cole\n\n(Sources: Federal Reserve G.19; Morningstar.) Educational only, not financial advice.\n\n#NewYear #personalfinance #401k #investing #debt #money",
+   "comment": "What's your 2027 goal? Follow Compound Cents for more.",
+   "batch": "Compound Cents (queued by ccpost.py)",
+   "added": "2026-12-11T09:21:15.000Z"
   }
  ]
 }
