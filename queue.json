@@ -9435,6 +9435,32 @@
    "comment": "What's your 2027 goal? Follow Compound Cents for more.",
    "batch": "Compound Cents (queued by ccpost.py)",
    "added": "2026-12-11T09:21:15.000Z"
+  },
+  {
+   "id": "20261231T2000_0af2393d",
+   "at": "2026-12-31T20:00",
+   "platforms": [
+    "ig"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-31/2000_tw-2027-trading-rules.mp4",
+   "caption": "Why these three: small position sizes keep one bad trade from ending your year; same-day options can go to zero in hours; and writing your reason down stops you from inventing a new one when the trade goes wrong.\n\nWhat's your #1 rule for 2027? \ud83d\udc47\n\nNot financial advice.\n\n#trading #tradingpsychology #options #0DTE #stockmarket #riskmanagement",
+   "comment": "What's your #1 rule? \ud83d\udc47",
+   "batch": "stpost 2026-12-31 (queued by hourly.py)",
+   "added": "2026-12-14T07:26:16.000Z"
+  },
+  {
+   "id": "20261231T2000_90da0368",
+   "at": "2026-12-31T20:00",
+   "platforms": [
+    "fb"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-31/2000_tw-2027-trading-rules_fb.mp4",
+   "caption": "Why these three: small position sizes keep one bad trade from ending your year; same-day options can go to zero in hours; and writing your reason down stops you from inventing a new one when the trade goes wrong.\n\nWhat's your #1 rule for 2027? \ud83d\udc47\n\nNot financial advice.\n\n#trading #tradingpsychology #options #0DTE #stockmarket #riskmanagement",
+   "comment": "What's your #1 rule? \ud83d\udc47",
+   "batch": "stpost 2026-12-31 (queued by hourly.py)",
+   "added": "2026-12-14T07:26:16.000Z"
   }
  ]
 }
