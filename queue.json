@@ -9398,6 +9398,32 @@
    "added": "2026-12-11T09:21:15.000Z"
   },
   {
+   "id": "20261230T2000_f3af0a14",
+   "at": "2026-12-30T20:00",
+   "platforms": [
+    "ig"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-30/2000_tw-sp500-into-2027.mp4",
+   "caption": "The numbers: the S&P 500 closed at 7,066.17 on Dec 11 2026 vs a 52-week high of 7,844.52 (-9.9%). The Fed raised rates on Dec 9 and November payrolls fell by 6,000.\n\nWhat the card leaves out:\n\u2192 Wall Street targets are guesses, not promises\n\u2192 Stocks have risen in plenty of years that started this way\n\nUp or down in 2027? \ud83d\udc47\n\n(Sources: Fed, BLS. Prices: Yahoo closes through Dec 11 2026.) Not financial advice.\n\n#SP500 #stockmarket #NewYear #Fed #investing #stocks",
+   "comment": "Up or down in 2027? \ud83d\udc47",
+   "batch": "stpost 2026-12-30 (queued by hourly.py)",
+   "added": "2026-12-14T07:24:42.000Z"
+  },
+  {
+   "id": "20261230T2000_503f5d27",
+   "at": "2026-12-30T20:00",
+   "platforms": [
+    "fb"
+   ],
+   "kind": "reel",
+   "media": "https://smartrader19-star.github.io/smartrader19-posts/2026-12-30/2000_tw-sp500-into-2027_fb.mp4",
+   "caption": "The numbers: the S&P 500 closed at 7,066.17 on Dec 11 2026 vs a 52-week high of 7,844.52 (-9.9%). The Fed raised rates on Dec 9 and November payrolls fell by 6,000.\n\nWhat the card leaves out:\n\u2192 Wall Street targets are guesses, not promises\n\u2192 Stocks have risen in plenty of years that started this way\n\nUp or down in 2027? \ud83d\udc47\n\n(Sources: Fed, BLS. Prices: Yahoo closes through Dec 11 2026.) Not financial advice.\n\n#SP500 #stockmarket #NewYear #Fed #investing #stocks",
+   "comment": "Up or down in 2027? \ud83d\udc47",
+   "batch": "stpost 2026-12-30 (queued by hourly.py)",
+   "added": "2026-12-14T07:24:42.000Z"
+  },
+  {
    "id": "20261231T1100_34e155db",
    "at": "2026-12-31T11:00",
    "platforms": [
