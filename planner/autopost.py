@@ -175,7 +175,17 @@ def fingerprint(p):
 def git(*args, input=None, check=True):
     env = dict(os.environ, GIT_AUTHOR_NAME="autopost", GIT_AUTHOR_EMAIL="noreply@github.com",
                GIT_COMMITTER_NAME="autopost", GIT_COMMITTER_EMAIL="noreply@github.com")
-    r = subprocess.run(["git", "-C", str(ROOT), *args], input=input, capture_output=True, text=True, env=env)
+    # network blips on the runner ("Could not connect to server", 300 s timeouts) failed whole runs on Dec 18 2026:
+    # retry network commands, and give up on a stalled connection after 30 s instead of 300 s
+    env.update(GIT_HTTP_LOW_SPEED_LIMIT="1000", GIT_HTTP_LOW_SPEED_TIME="30")
+    net = args[0] in ("ls-remote", "fetch", "push", "pull")
+    for attempt in range(5 if net else 1):
+        r = subprocess.run(["git", "-C", str(ROOT), *args], input=input, capture_output=True, text=True, env=env)
+        if not (net and r.returncode and r.returncode != 2 and any(
+                s in r.stderr for s in ("unable to access", "Could not connect", "timed out", "Connection reset",
+                                        "Could not resolve", "early EOF", "RPC failed", "502", "503", "504"))):
+            break
+        time.sleep(10 * (attempt + 1))
     if check and r.returncode:
         raise RuntimeError(f"git {args[0]} failed: {r.stderr.strip()}")
     return r
