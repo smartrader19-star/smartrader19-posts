@@ -103,8 +103,9 @@ a { color: var(--blue); }
 .pill.missed { border-left-color: var(--amber); background: var(--amber-soft); }
 .pill.posting { border-left-color: var(--blue); }
 .net { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; color: #fff; font: 800 11px/1 Arial, sans-serif; box-shadow: 0 0 0 2px var(--panel); position: relative; }
-.net.fb, .net.fb2 { background: var(--fb); }
+.net.fb, .net.fb2, .net.fb3 { background: var(--fb); }
 .net.fb2 { background: #0b4fb3; font-size: 9px; letter-spacing: -0.5px; }
+.net.fb3 { background: #e8741e; font-size: 9px; letter-spacing: -0.5px; }
 .net.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
 .net.big { width: 22px; height: 22px; }
 .net::after { content: ""; position: absolute; right: -3px; top: -3px; width: 8px; height: 8px; border-radius: 50%; display: none; box-shadow: 0 0 0 1.5px var(--panel); }
@@ -337,6 +338,7 @@ const CFG = {
   profiles: [
     { id: "fb", net: "Facebook", name: "SmarTrader" },
     { id: "fb2", net: "Facebook", name: "Compound Cents" },   // owner, Oct 18 2026: second Page (Facebook only, platform fb2)
+    { id: "fb3", net: "Facebook", name: "Life of Ai" },       // owner, Dec 24 2026: third Page (Facebook only, platform fb3)
     { id: "ig", net: "Instagram", name: "@smartrader_official" },
   ],
 };
@@ -350,8 +352,8 @@ const store = {
 const S = {
   posts: [], state: {}, runs: [], wf: null, user: null, loaded: false, err: "",
   view: store.get("stp_view") || (innerWidth < 860 ? "list" : "calendar"),
-  filter: "all", show: { fb: true, fb2: true, ig: true }, q: "", week0: null, sel: new Set(), selecting: false,
-  dest: { fb: true, fb2: false, ig: true }, rows: [], open: null,
+  filter: "all", show: { fb: true, fb2: true, fb3: true, ig: true }, q: "", week0: null, sel: new Set(), selecting: false,
+  dest: { fb: true, fb2: false, fb3: false, ig: true }, rows: [], open: null,
   add: store.get("stp_add") || "single", single: null,
 };
 
@@ -458,7 +460,7 @@ function visible() {
 
 /* ---------- icons ---------- */
 const netName = pl => { const p = CFG.profiles.find(x => x.id === pl); return p ? `${p.net} (${p.name})` : pl; };
-const netIcon = (pl, st, big) => `<span class="net ${pl}${big ? " big" : ""}${st ? " s-" + st : ""}" title="${netName(pl)}${st ? ": " + st : ""}">${pl === "fb" ? "f" : pl === "fb2" ? "f2" : '<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>'}</span>`;
+const netIcon = (pl, st, big) => `<span class="net ${pl}${big ? " big" : ""}${st ? " s-" + st : ""}" title="${netName(pl)}${st ? ": " + st : ""}">${pl === "fb" ? "f" : pl === "fb2" ? "f2" : pl === "fb3" ? "f3" : '<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>'}</span>`;
 const kindIcon = k => k === "reel"
   ? '<span class="kind" title="Reel"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg></span>'
   : '<span class="kind" title="Image"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></span>';
@@ -635,7 +637,7 @@ function readSheet(buf, name) {
   rows.slice(hi + 1).forEach((r, i) => {
     if (!r.some(c => String(c).trim()) || String(r[0]).trim().startsWith("#")) return;
     const row = { n: out.length + 1, line: hi + i + 2, at: parseTime(get(r, "POSTING TIME")), rawAt: get(r, "POSTING TIME"), caption: String(r[col.CAPTION] ?? "").replace(/\r\n?/g, "\n"), media: get(r, "MEDIA"), comment: get(r, "FIRST COMMENT").replace(/\r\n?/g, "\n"), reel: get(r, "REEL OR STORY").toLowerCase(), errs: [], warns: [] };
-    const rp = (get(r, "PLATFORMS").toLowerCase().match(/facebook\s*2|\bfb2\b|facebook|instagram|insta|\bfb\b|\big\b/g) || []).map(x => /2$/.test(x) ? "fb2" : x.startsWith("f") ? "fb" : "ig");
+    const rp = (get(r, "PLATFORMS").toLowerCase().match(/facebook\s*[23]|\bfb[23]\b|facebook|instagram|insta|\bfb\b|\big\b/g) || []).map(x => /2$/.test(x) ? "fb2" : /3$/.test(x) ? "fb3" : x.startsWith("f") ? "fb" : "ig");
     if (rp.length) row.platforms = CFG.profiles.map(p => p.id).filter(k => rp.includes(k));   // per-row destination
     const ext = (row.media.split("?")[0].split(".").pop() || "").toLowerCase();
     row.kind = row.reel === "reel" || ["mp4", "mov"].includes(ext) ? "reel" : "image";
