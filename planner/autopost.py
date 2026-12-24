@@ -19,6 +19,8 @@ crash can't make it post twice. Local testing: QUEUE_FILE=path/to/queue.json ski
 Secrets (set once by meta_setup.py): META_PAGE_TOKEN (never-expiring Page token), META_PAGE_ID, META_IG_ID.
 Second Facebook Page (owner, Oct 18 2026; Facebook only, platform "fb2"): META_PAGE2_TOKEN + META_PAGE2_ID, set by
 `meta_setup.py --add-page` without touching the main connection.
+Third Facebook Page (owner, Dec 24 2026; Facebook only, platform "fb3") = LIFE OF AI: META_PAGE3_TOKEN + META_PAGE3_ID,
+set by `meta_setup.py --add-page 3`.
 """
 import datetime as dt
 import hashlib, json, os, subprocess, sys, time
@@ -44,8 +46,11 @@ PAGE = os.environ.get("META_PAGE_ID", "").strip()
 IG = os.environ.get("META_IG_ID", "").strip()
 TOKEN2 = os.environ.get("META_PAGE2_TOKEN", "").strip()
 PAGE2 = os.environ.get("META_PAGE2_ID", "").strip()
-FB_PAGES = {"fb": (TOKEN, PAGE), "fb2": (TOKEN2, PAGE2)}   # Facebook platform -> (Page token, Page id)
-NET_NAME = {"fb": "Facebook", "fb2": "Facebook 2", "ig": "Instagram"}
+TOKEN3 = os.environ.get("META_PAGE3_TOKEN", "").strip()
+PAGE3 = os.environ.get("META_PAGE3_ID", "").strip()
+FB_PAGES = {"fb": (TOKEN, PAGE), "fb2": (TOKEN2, PAGE2), "fb3": (TOKEN3, PAGE3)}   # Facebook platform -> (Page token, Page id)
+NET_NAME = {"fb": "Facebook", "fb2": "Facebook 2", "fb3": "Facebook 3", "ig": "Instagram"}
+ADD_FLAG = {"fb2": "--add-page", "fb3": "--add-page 3"}
 
 
 def now():
@@ -58,7 +63,7 @@ def iso(t):
 
 def scrub(s):
     s = str(s)
-    for t in (TOKEN, TOKEN2):
+    for t in (TOKEN, TOKEN2, TOKEN3):
         if t:
             s = s.replace(t, "***")
     return s
@@ -77,7 +82,7 @@ def fb_page(plat):
     """(token, page id) for a Facebook platform; a clear error if that Page isn't connected yet."""
     tok, page = FB_PAGES[plat]
     if not (tok and page):
-        raise MetaError(f"{NET_NAME[plat]} isn't connected yet: run planner/meta_setup.py --add-page on the PC")
+        raise MetaError(f"{NET_NAME[plat]} isn't connected yet: run planner/meta_setup.py {ADD_FLAG.get(plat, '')} on the PC")
     return tok, page
 
 
@@ -229,7 +234,7 @@ def save_state(state):
 def status_md(state):
     items = load_queue()
     rows = ["# smarTrader19 autopost status", "", f"Updated {iso(now())}. Times are Eastern. The dashboard shows the same.", "",
-            "| Date | Time | Caption | Facebook | Facebook 2 | Instagram |", "|---|---|---|---|---|---|"]
+            "| Date | Time | Caption | Facebook | Facebook 2 | Facebook 3 | Instagram |", "|---|---|---|---|---|---|---|"]
     def cell(p, plat):
         if plat not in p["platforms"]:
             return "-"
@@ -242,7 +247,7 @@ def status_md(state):
     for p in sorted(items, key=lambda p: p["due"], reverse=True)[:80]:
         when = dt.datetime.fromisoformat(p["at"])
         cap = (p["caption"].splitlines() or [""])[0].replace("|", "/")[:60]
-        rows.append(f"| {when:%Y-%m-%d} | {when.strftime('%I:%M %p').lstrip('0')} | {cap} | {cell(p, 'fb')} | {cell(p, 'fb2')} | {cell(p, 'ig')} |")
+        rows.append(f"| {when:%Y-%m-%d} | {when.strftime('%I:%M %p').lstrip('0')} | {cap} | {cell(p, 'fb')} | {cell(p, 'fb2')} | {cell(p, 'fb3')} | {cell(p, 'ig')} |")
     return "\n".join(rows) + "\n"
 
 
@@ -513,10 +518,12 @@ def check(date):
     page = call("GET", f"{API}/{PAGE}", dict(fields="name"))
     acct = call("GET", f"{API}/{IG}", dict(fields="username"))
     print(f"Facebook Page: {page.get('name')}   Instagram: @{acct.get('username')}")
-    if TOKEN2 and PAGE2:
-        print("Facebook Page 2:", call("GET", f"{API}/{PAGE2}", dict(fields="name"), token=TOKEN2).get("name"))
-    elif any("fb2" in p["platforms"] for p in load_queue()):
-        print("!! posts target Facebook Page 2 but it isn't connected: run planner/meta_setup.py --add-page")
+    for plat, n in (("fb2", 2), ("fb3", 3)):
+        tok, pid = FB_PAGES[plat]
+        if tok and pid:
+            print(f"Facebook Page {n}:", call("GET", f"{API}/{pid}", dict(fields="name"), token=tok).get("name"))
+        elif any(plat in p["platforms"] for p in load_queue()):
+            print(f"!! posts target Facebook Page {n} but it isn't connected: run planner/meta_setup.py {ADD_FLAG[plat]}")
     try:
         q = call("GET", f"{API}/{IG}/content_publishing_limit", dict(fields="config,quota_usage"))["data"][0]
         print(f"Instagram API posts used in the last 24 h: {q.get('quota_usage')} of {q.get('config', {}).get('quota_total')}")
@@ -589,7 +596,7 @@ def dry(date=None):
         if date and not in_day(p, date):
             continue
         st = lambda pl: state.get(key(p, pl), {}).get("status", "scheduled") if pl in p["platforms"] else "-"
-        print(f"{label(p)}  UTC {p['due']:%m-%d %H:%M}  {p['kind']:<5}  fb={st('fb'):<9} fb2={st('fb2'):<9} ig={st('ig'):<9} "
+        print(f"{label(p)}  UTC {p['due']:%m-%d %H:%M}  {p['kind']:<5}  fb={st('fb'):<9} fb2={st('fb2'):<9} fb3={st('fb3'):<9} ig={st('ig'):<9} "
               f"{p['caption'].splitlines()[0][:50]}")
 
 
